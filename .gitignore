@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.db
+*.log
+checkpoints/
+data/
+.env
+.DS_Store
+.ipynb_checkpoints/
+*.ipynb
+
+# Hugging Face cache
+~/.cache/huggingface/
+/model_cache/
+
+# OS generated
+Thumbs.db
